@@ -24,11 +24,11 @@ Easy Rip command>help
 看一段演示命令：
 ```
 # 设定参数
-Easy Rip command>-i "C:\你的视频.mp4" -o 这是输出的文件名前缀 -preset x264sub -sub "E:\字幕文件夹\你的字幕.ass" -crf 11.4 -deblock -5,1.4
+Easy Rip command>-i "C:\你的视频.mp4" -o 这是输出的文件名前缀 -preset x264slow -sub "E:\字幕文件夹\你的字幕.ass" -crf 11.4 -deblock -5,1.4
 Easy Rip command>run exit
 
 # 相当于
->easyrip -i "C:\你的视频.mp4" -o 这是输出的文件名前缀 -preset x264sub -sub "E:\字幕文件夹\你的字幕.ass" -crf 11.4 -deblock -5,1.4 -run exit
+>easyrip -i "C:\你的视频.mp4" -o 这是输出的文件名前缀 -preset x264slow -sub "E:\字幕文件夹\你的字幕.ass" -crf 11.4 -deblock -5,1.4 -run exit
 ```
 
 这个代码的意思是：
