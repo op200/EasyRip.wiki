@@ -37,8 +37,8 @@ Easy Rip command>run exit
 这个代码的意思是：
 * -i 输入视频
 * -o 设置输出的文件名前缀
-* -preset 预设为 x264sub，它是一个 x264 压制内嵌视频的预设，具体有哪些预设可以在 help 中看到
-* -sub 用来压内嵌的字幕
+* -preset 预设为 x264slow，它是一个用 x264 编码器编码视频的预设，具体有哪些预设可以在 help 中看到
+* -sub 使用 libass 滤镜内嵌字幕
 * -crf 覆写预设中 x264 的 crf 参数为 11.4
 * -deblock 覆写预设中 x264 的 deblock 参数为 -5,1.4
 * -run exit 依次执行队列中所有的压制，exit 意为在压完后退出程序
@@ -49,8 +49,9 @@ Easy Rip command>run exit
 # 使用 x265-快速 预设，启用内嵌模式，重混为 mp4 封装，封装帧率改为 24000/1001 fps
 Easy Rip command>-i "C:\你的视频1.mkv" -o "video 1" -preset x265fast -sub "E:\字幕文件夹\你的字幕.ass" -muxer mp4 -r 24000/1001
 
-# 使用 x265-较慢 预设，复制音频轨，重混为 mkv 封装，封装帧率改为 666 fps
-Easy Rip command>-i "C:\你的视频2.avi" -o "video 2"  -preset x265slow -c:a copy -muxer mkv -r 666
+# 使用 x265-较慢 预设，启用自动内嵌模式，复制音频轨，重混为 mkv 封装，封装帧率改为 666 fps
+# 注意这里的 -sub auto 会将同目录下的所有同前缀字幕依次作为输入
+Easy Rip command>-i "C:\你的视频2.avi" -o "video 2" -preset x265slow -sub auto -c:a copy -muxer mkv -r 666
 
 # 使用文件对话框选择输入的文件，使用 x265-满参 预设，覆写预设中的 x265 的 limit-tu 参数为 2，使用 libopus 将音频轨压为 opus 格式，音频码率为 160kbps
 Easy Rip command>-i fd -preset x265full -limit-tu 2 -c:a libopus -b:a 160k
