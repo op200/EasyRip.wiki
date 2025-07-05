@@ -86,11 +86,52 @@ Easy Rip command>exit
 
 
 
+### 内封字幕
+
+子集化 ASS 和 字体文件 和自动混流功能
+
+仅子集化
+```
+# -i 输入的是 ASS 文件，用 ? 分隔，-o 是输出目录
+# -subset-font-dir 指定，同样可以用 ? 分隔以输入多个
+Easy Rip command>-i 01.ass?02.ass -preset subset -o subset-folder -subset-font-dir my-font-dir?second-font-dir
+
+# 可以启用在 Windows 注册表中搜索已安装字体
+Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-font-dir -subset-use-win-font 1
+
+# 还有一些其他功能，具体见 help
+Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-font-dir -subset-use-libass-spec 1 -subset-drop-unrander 0 -subset-drop-unkow-data 0 -subset-strict 1
+```
+
+仅内封
+```
+# -only-mux-sub-path 指定字幕和字体所在文件夹
+Easy Rip command>-i my-video.mp4 -preset copy -only-mux-sub-path subset-folder
+```
+
+自动子集化并内封
+```
+# 使用 -soft-sub 指定输入的字幕
+Easy Rip command>-i 01.mp4 -preset copy -subset-font-dir my-font-dir -soft-sub 01.zh-Hans.ass?01.zh-Hant.ass
+
+# 用 auto 关键字即可自动搜索前缀相同的 ASS (假设现在视频同目录下有 01.zh-Hans.ass 和 01.zh-Hant.ass)
+# 文件名中缀使用的语言标签会自动翻译并写入轨道标题
+Easy Rip command>-i 01.mp4 -preset x265fast2 -subset-font-dir my-font-dir -soft-sub auto
+
+# auto:... 可以指定中缀
+Easy Rip command>-i 01.mp4 -preset x265slow -subset-font-dir my-font-dir -soft-sub auto:zh-CN:en:ja
+```
+
+
+
+
+### 自定义语句
 当然，支持自定义语句，可以用命令行调任何东西：
 ```
 # 例如像这样把视频用 FFmpeg 解码推给 VVenC
 Easy Rip command>-i testVideo.mkv -o testVideoOutput -preset custom -custom:format 'ffmpeg -i "{input}" -map {ffmap} -f yuv4mpegpipe - | vvenc -i - --y4m --preset {vvenc-preset} -o "{output}"' -custom:suffix 266 -ffmap 0:v:0 -vvenc-preset slower
 ```
+
 
 
 
