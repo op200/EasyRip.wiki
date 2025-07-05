@@ -2,7 +2,7 @@
 
 可以直接下载编译好的exe，双击执行，或者用命令行传参执行
 
-```
+```pwsh
 # 运行exe，键入 'help'
 Easy Rip command>help
 # 这样可以输出帮助文档
@@ -25,7 +25,7 @@ Easy Rip command>help
 每次执行一次参数设定，都会往队列里塞入，最后统一按次序执行
 
 看一段演示命令：
-```
+```pwsh
 # 设定参数
 Easy Rip command>-i "C:\你的视频.mp4" -o 这是输出的文件名前缀 -preset x264slow -sub "E:\字幕文件夹\你的字幕.ass" -crf 11.4 -deblock -5,1.4
 Easy Rip command>run exit
@@ -45,7 +45,7 @@ Easy Rip command>run exit
 
 
 再来看一段：
-```
+```pwsh
 # 使用 x265-快速 预设，启用内嵌模式，重混为 mp4 封装，封装帧率改为 24000/1001 fps
 Easy Rip command>-i "C:\你的视频1.mkv" -o "video 1" -preset x265fast -sub "E:\字幕文件夹\你的字幕.ass" -muxer mp4 -r 24000/1001
 
@@ -91,7 +91,7 @@ Easy Rip command>exit
 子集化 ASS 和 字体文件 和自动混流功能
 
 仅子集化
-```
+```pwsh
 # -i 输入的是 ASS 文件，用 ? 分隔，-o 是输出目录
 # -subset-font-dir 指定，同样可以用 ? 分隔以输入多个
 Easy Rip command>-i 01.ass?02.ass -preset subset -o subset-folder -subset-font-dir my-font-dir?second-font-dir
@@ -104,13 +104,13 @@ Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-f
 ```
 
 仅内封
-```
+```pwsh
 # -only-mux-sub-path 指定字幕和字体所在文件夹
 Easy Rip command>-i my-video.mp4 -preset copy -only-mux-sub-path subset-folder
 ```
 
 自动子集化并内封
-```
+```pwsh
 # 使用 -soft-sub 指定输入的字幕
 Easy Rip command>-i 01.mp4 -preset copy -subset-font-dir my-font-dir -soft-sub 01.zh-Hans.ass?01.zh-Hant.ass
 
@@ -127,7 +127,7 @@ Easy Rip command>-i 01.mp4 -preset x265slow -subset-font-dir my-font-dir -soft-s
 
 ### 自定义语句
 当然，支持自定义语句，可以用命令行调任何东西：
-```
+```pwsh
 # 例如像这样把视频用 FFmpeg 解码推给 VVenC
 Easy Rip command>-i testVideo.mkv -o testVideoOutput -preset custom -custom:format 'ffmpeg -i "{input}" -map {ffmap} -f yuv4mpegpipe - | vvenc -i - --y4m --preset {vvenc-preset} -o "{output}"' -custom:suffix 266 -ffmap 0:v:0 -vvenc-preset slower
 ```
@@ -137,7 +137,7 @@ Easy Rip command>-i testVideo.mkv -o testVideoOutput -preset custom -custom:form
 
 
 ### Web serve
-```
+```pwsh
 Easy Rip command>server 8000 123
 ```
 这样可以在端口 8000 启动 Web 服务，密码设为 123（具体语法见 help）
