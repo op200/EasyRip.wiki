@@ -100,7 +100,7 @@ Easy Rip command>-i 01.ass?02.ass -preset subset -o subset-folder -subset-font-d
 Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-font-dir -subset-use-win-font 1
 
 # 还有一些其他功能，具体见 help
-Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-font-dir -subset-use-libass-spec 1 -subset-drop-unrander 0 -subset-drop-unkow-data 0 -subset-strict 1
+Easy Rip command>-i 01.ass -preset subset -o subset-folder -subset-font-dir my-font-dir -subset-use-libass-spec 1 -subset-drop-non-render 0 -subset-drop-unkow-data 0 -subset-strict 1
 ```
 
 仅内封
