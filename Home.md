@@ -1,9 +1,14 @@
 ### 入门
 
-可以直接下载编译好的exe，双击执行，或者用命令行传参执行
+可以使用 pip 安装或直接下载编译好的exe，双击执行exe，或者用命令行传参执行
+
+建议使用 pip 安装：
+1. 安装新版 Python
+2. 用 pip 安装 easyrip `pip install -U easyrip`
 
 ```pwsh
-# 运行exe，键入 'help'
+# 用 pip 安装好了的话，命令行运行 easyrip 即可启动
+# 使用 exe 的话，双击运行 exe，键入 'help'
 Easy Rip command>help
 # 这样可以输出帮助文档
 
@@ -11,7 +16,7 @@ Easy Rip command>help
 >easyrip help
 # 这样可以输出帮助文档并在输出后进入 'Easy Rip command>' 状态
 
-# 用 python 执行 py 文件
+# 如果想修改源码并调试，用 python 执行 py 文件
 >python easyrip.py help
 ```
 
