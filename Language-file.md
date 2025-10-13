@@ -15,7 +15,7 @@ e.g. `lang_zh-Hant-HK.toml`
 HELP_DOC = "English - US - help ..."
 NEW_VER_TIP = "{} has new version {}. You can download it: {}"
 # str: str
-"I left my ​​trunk​​ in the ​​elevator​​ of my ​​apartment​​ ​​building​​. I need to go ​​check​​ if it's still there." = "I left my ​​boot​​ in the ​​lift​​ of my ​​flat​​ ​​block​​. I need to go ​​check​​ if it's still there." # US -> GB
+"I left my ​​trunk​​ in the ​​elevator​​ of my ​​apartment​​ ​​building​​." = "I left my ​​boot​​ in the ​​lift​​ of my ​​flat​​ ​​block​​." # US -> GB
 ```
 
 ## JSON
