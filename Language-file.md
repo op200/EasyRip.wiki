@@ -1,23 +1,16 @@
 # How to use
 Create translation file in `./` or the `config open` dir
 
-file.stem: lang_`lang_tag`  
+file.stem: lang_`lang-tag`  
 file.suffix: `.json` or `.toml`  
-e.g. `lang_zh_Hant_HK.toml`
-
-Necessary keys:  
-`LANG_TAG`: lang tag str  
-`LANG_MAP`: dict[str, str]
+e.g. `lang_zh-Hant-HK.toml`
 
 
 # Eexample
 
 ## TOML
-`lang_en_GB.toml`
+`lang_en-GB.toml`
 ```toml
-LANG_TAG = "en-GB"
-
-[LANG_MAP]
 # Enum Extra_text_index
 HELP_DOC = "English - US - help ..."
 NEW_VER_TIP = "{} has new version {}. You can download it: {}"
@@ -26,13 +19,10 @@ NEW_VER_TIP = "{} has new version {}. You can download it: {}"
 ```
 
 ## JSON
-`lang_zh_Hant_TW.json`
+`lang_zh-Hant-TW.json`
 ```json
 {
-  "LANG_TAG": "zh-Hant-TW",
-  "LANG_MAP": {
-    "HELP_DOC": "台標繁體幫助文件 ...",
-    "org lang": "原語言"
-  }
+  "HELP_DOC": "台標繁體幫助文件 ...",
+  "org lang": "原語言"
 }
 ```
