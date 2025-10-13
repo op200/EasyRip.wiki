@@ -12,7 +12,7 @@ e.g. `lang_zh-Hant-HK.toml`
 `lang_en-GB.toml`
 ```toml
 # Enum Extra_text_index
-HELP_DOC = "English - US - help ..."
+HELP_DOC = "British English - help ..."
 NEW_VER_TIP = "{} has new version {}. You can download it: {}"
 # str: str
 "I left my ​​trunk​​ in the ​​elevator​​ of my ​​apartment​​ ​​building​​." = "I left my ​​boot​​ in the ​​lift​​ of my ​​flat​​ ​​block​​." # US -> GB
