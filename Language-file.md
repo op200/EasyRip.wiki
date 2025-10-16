@@ -11,18 +11,15 @@ e.g. `lang_zh-Hant-HK.toml`
 ## TOML
 `lang_en-GB.toml`
 ```toml
-# Enum Extra_text_index
-HELP_DOC = "British English - help ..."
-NEW_VER_TIP = "{} has new version {}. You can download it: {}"
-# str: str
-"I left my ​​trunk​​ in the ​​elevator​​ of my ​​apartment​​ ​​building​​." = "I left my ​​boot​​ in the ​​lift​​ of my ​​flat​​ ​​block​​." # US -> GB
+# US -> GB
+"I left my ​​trunk​​ in the ​​elevator​​ of my ​​apartment​​ ​​building​​." = "I left my ​​boot​​ in the ​​lift​​ of my ​​flat​​ ​​block​​."
 ```
 
 ## JSON
 `lang_zh-Hant-TW.json`
 ```json
 {
-  "HELP_DOC": "台標繁體幫助文件 ...",
+  "help doc": "幫助文件",
   "org lang": "原語言"
 }
 ```
