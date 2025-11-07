@@ -25,6 +25,20 @@ Easy Rip command>help
 
 
 
+### 查看文档
+
+```pwsh
+# 查看全部文档
+Easy Rip command>help
+
+# 查看指定命令或选项的文档
+Easy Rip command>help -i  # 查看 -i 的文档
+Easy Rip command>help -p x265slow  # 查看 -p 的 x265slow 的参数
+```
+
+
+
+
 ### 压制语法
 
 每次执行一次参数设定，都会往队列里塞入，最后统一按次序执行
