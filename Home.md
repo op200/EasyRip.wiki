@@ -20,7 +20,7 @@ Easy Rip command>help
 >python easyrip.py help
 ```
 
-也可以用 python import py 文件，直接调用里面的函数，这里就不演示 py 代码了
+也可以用 python import easyrip，直接调用里面的函数，这里就不演示 py 代码了
 
 
 
