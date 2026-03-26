@@ -1,7 +1,6 @@
 ### 入门
 
 可以使用 pip 安装或直接下载编译好的exe，双击执行exe，或者用命令行传参执行  
-（推荐使用 pip 安装）
 
 建议使用 pip 安装：
 
@@ -169,6 +168,6 @@ Easy Rip command>-i testVideo.mkv -o testVideoOutput -preset custom -custom:form
 Easy Rip command>server 8000 123
 ```
 
-这样可以在端口 8000 启动 Web 服务，密码设为 123（具体语法见 help）
+这样可以在端口 8000 启动 Web 服务，密码设为 123（具体语法见 help server）
 
 启动服务后，在 [Web Panel](https://op200.github.io/EasyRip-WebPanel/) 中可以远程控制
